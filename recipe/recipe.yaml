@@ -1,5 +1,5 @@
 context:
-  version: "2.34.0"
+  version: "2.35.0"
 
 package:
   name: sesh
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/joshmedeski/sesh/archive/v${{ version }}.tar.gz
-  sha256: 40cf45bb326fae61e06835182ce0987a83de9c823a6c0ea0eb3ef5d7e0344136
+  sha256: d1d4850a07648a78f9fc844a052385e54499495e710eab358080139d89733fb6
 
 build:
   number: 0
